@@ -1,0 +1,138 @@
+/* Modern login styles - scoped to Login page */
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#e53935; /* red accent */
+  --muted:#6b7280;
+  --shadow: 0 6px 18px rgba(15,23,42,0.08);
+}
+
+.login-page{
+  min-height: calc(100vh - 120px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+  padding:40px 16px;
+}
+
+.login-card{
+  width:100%;
+  max-width:980px;
+  background:transparent;
+  display:flex;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow: var(--shadow);
+}
+
+/* Header placeholder spacing */
+.site-header-space{
+  height:64px;
+}
+
+/* Minimal header tweaks to fit login visuals */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:64px;
+  background:transparent;
+}
+.navbar .navbar-brand{
+  font-weight:700;
+  color:#0b1220;
+}
+
+.login-visual{
+  flex:1.1;
+  position:relative;
+  display:none; /* hidden on small screens */
+}
+
+.login-visual img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.visual-overlay{
+  position:absolute;
+  left:16px;
+  bottom:24px;
+  color:#fff;
+  text-shadow: 0 4px 18px rgba(0,0,0,0.25);
+}
+
+.visual-overlay h2{
+  margin:0 0 6px 0;
+  font-size:28px;
+  letter-spacing: -0.4px;
+}
+
+.visual-overlay p{
+  margin:0;
+  opacity:0.95;
+}
+
+.login-form{
+  flex:0.9;
+  background:var(--card);
+  padding:34px 28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.form-content{
+  width:100%;
+  max-width:360px;
+}
+
+.form-title{
+  margin:0 0 6px 0;
+  font-size:20px;
+}
+
+.form-sub{
+  margin:0 0 18px 0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.form-foot{
+  margin-top:14px;
+  text-align:center;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.login-alert{
+  position:fixed;
+  top:16px;
+  right:16px;
+  background:#fff4f4;
+  color:#7a1f1f;
+  border-left:4px solid var(--accent);
+  padding:10px 14px;
+  border-radius:6px;
+  box-shadow:0 6px 14px rgba(15,23,42,0.06);
+  z-index:1100;
+}
+
+.spinner-wrap{display:flex;align-items:center;justify-content:center;height:180px}
+
+@media(min-width:900px){
+  .login-visual{display:block}
+  .login-form{flex:0.9}
+}
+
+@media(max-width:640px){
+  .login-card{flex-direction:column;border-radius:10px}
+  .login-visual{height:140px}
+  .visual-overlay{left:12px;bottom:12px}
+  .login-form{padding:20px}
+}
+
+/* Add bottom padding so content isn't hidden behind fixed footer */

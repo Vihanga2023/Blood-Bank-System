@@ -1,0 +1,126 @@
+.sidebar {
+    height: 100vh !important;
+    /* border-radius: 5px;  */
+    background-color: #771104f1;
+    box-shadow: 0 0 2px gray;
+    color: white; 
+}
+
+.menu {
+    padding-top: 20px;
+}
+
+.menu-item {
+    padding-top: 30px; 
+}
+.menu-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem; 
+}
+.menu-item i {
+    font-size: 1.2rem;
+    margin: 0 15px;
+    color: white;
+ }
+ .active {
+     background-color: white;
+     padding: 10px;
+     margin-top: 25px;
+    
+ }
+ .active a,
+ .active i {
+     color: #771104f1;
+ }
+
+/* Profile Section Styles */
+.profile-section {
+    background: linear-gradient(135deg, #771104f1, #a01414);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.profile-avatar {
+    margin-right: 15px;
+}
+
+.profile-avatar i {
+    font-size: 3rem;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.profile-info h4 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.profile-role {
+    margin: 5px 0 0 0;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-style: italic;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.profile-item i {
+    margin-right: 10px;
+    width: 16px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-item span {
+    flex: 1;
+    word-break: break-word;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .profile-section {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .profile-avatar {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .profile-info h4 {
+        font-size: 1.1rem;
+    }
+}

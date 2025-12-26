@@ -1,0 +1,86 @@
+/* Make login page content and footer always fit viewport height */
+.login-fullscreen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.login-content {
+  flex: 1 0 auto;
+}
+/* Padding for pages with fixed footer (used only on Login) */
+.with-footer-padding {
+  padding-bottom: 80px; /* Adjust to match footer height */
+}
+
+/* specifically for login page visuals when footer is fixed */
+.login-page.with-footer-padding{ padding-bottom: 100px }
+/* High quality image display */
+.high-quality-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  image-rendering: auto;
+  /* For retina screens, use high-res images as src */
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*overflow: hidden;*/
+}
+
+.form-banner img{
+    height: 100%;
+    width: 100%;
+}
+
+.form-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* *******************
+*****loader****************/
+.loader-container{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.3);
+
+}
+.loader{
+  width: 48px;
+  height: 48px;
+  border:5px solid #fff;
+  border-bottom-color: #ff3d00;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+@keyframes rotation{
+  0%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+/* **************************
+***********navbar**************** */
+.navbar{
+  background-color: black !important;
+  color: white !important;
+
+}
+.nav-link,
+.navbar-brand{
+  background-color: black !important;
+  color: white !important;
+ 
+
+}
